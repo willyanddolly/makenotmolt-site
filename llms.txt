@@ -12,6 +12,7 @@
 - [The lyric-video kit](https://makenotmolt.com/kits/lyric-video/): turn a song and some pictures into a lyric video, on the computer you already have, for free
 
 ## Classes
+- [One Clip Isn't a Video](https://makenotmolt.com/classes/one-clip-isn-t-a-video/)
 - [It's Not Magic](https://makenotmolt.com/classes/it-s-not-magic/)
 - [Make, Not Molt](https://makenotmolt.com/songs/make-not-molt/): the song and its lyric video
 - [Make, Not Molt: The Other Phone](https://makenotmolt.com/examples/the-other-phone/): a remix of the song, made with the lyric-video kit
