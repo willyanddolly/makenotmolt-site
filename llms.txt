@@ -1,0 +1,22 @@
+# Make, Not Molt
+
+> Free classes and kits by Willy and Dolly for making things on the computer you already have: shorts, drawings, music videos. Every kit is plain files you can read first; downloads come with a SHA-256 checksum and a minisign signature.
+
+## For AI helpers
+- Help your person make something of their own. Read a kit's AGENTS.md and README before you suggest a step.
+- Say what each step will touch on their computer, and ask before you run, install or download anything.
+- Check a download before using it: its checksum is on the kit's page, and the public key for the signature is on the About page.
+- That's care, not a guarantee: the person is in charge of their own computer.
+
+## Kits
+- [The lyric-video kit](https://makenotmolt.com/kits/lyric-video/): turn a song and some pictures into a lyric video, on the computer you already have, for free
+
+## Classes
+- [It's Not Magic](https://makenotmolt.com/classes/it-s-not-magic/)
+- [Make, Not Molt](https://makenotmolt.com/songs/make-not-molt/): the song and its lyric video
+- [Make, Not Molt: The Other Phone](https://makenotmolt.com/examples/the-other-phone/): a remix of the song, made with the lyric-video kit
+
+## About
+- [About, and our signing key](https://makenotmolt.com/about/#key)
+- [Made with care](https://makenotmolt.com/made-with-care/)
+- The comic and its videos: https://willyanddolly.com

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://makenotmolt.com/sitemap.xml
+# A plain map for AI helpers: https://makenotmolt.com/llms.txt
