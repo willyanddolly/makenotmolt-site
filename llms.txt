@@ -10,9 +10,16 @@
 
 ## Kits
 - [The lyric-video kit](https://makenotmolt.com/kits/lyric-video/): turn a song and some pictures into a lyric video, on the computer you already have, for free
+- [The class-starters kit](https://makenotmolt.com/kits/class-starters/): small files to start from, one folder per class
 
 ## Classes
 - [One Clip Isn't a Video](https://makenotmolt.com/classes/one-clip-isn-t-a-video/)
+- [First Steps](https://makenotmolt.com/classes/first-steps/)
+- [Make a Terminal Treasure Hunt](https://makenotmolt.com/classes/make-a-terminal-treasure-hunt/)
+- [Shapes That Remember](https://makenotmolt.com/classes/shapes-that-remember/)
+- [Sound Is Numbers Too](https://makenotmolt.com/classes/sound-is-numbers-too/)
+- [Make It Move](https://makenotmolt.com/classes/make-it-move/)
+- [Give Your Short a Voice](https://makenotmolt.com/classes/give-your-short-a-voice/)
 - [It's Not Magic](https://makenotmolt.com/classes/it-s-not-magic/)
 - [Make, Not Molt](https://makenotmolt.com/songs/make-not-molt/): the song and its lyric video
 - [Make, Not Molt: The Other Phone](https://makenotmolt.com/examples/the-other-phone/): a remix of the song, made with the lyric-video kit
